@@ -1,7 +1,7 @@
 {
   "id": "formacao-dica-diagnostico-v72",
   "lang": "es",
-  "url": "https://linnoff88-dev.github.io/
+  "url": "https://linnoff88-dev.github.io/arckhe-formacao-dica-diagnostico-v72/
   "nome": "DICA 1 · Diagnóstico: el Mapa del Cliente",
   "sub": "Formación DICA · curso 1 de 2",
   "volta": {
@@ -13,7 +13,7 @@
     "t": "Curso 1 de 2",
     "texto": "Después del diagnóstico viene el curso 2: implementar el primer asistente, capacitar a la dueña y al equipo, y acompañar hasta que ande solo.",
     "link": "Ir al curso 2",
-    "href": "https://linnoff88-dev.github.io/
+    "href": "https://linnoff88-dev.github.io/arckhe-formacao-dica-diagnostico-v72/
   },
   "rodape": "ARCKHÉ AI · contenido abierto y gratuito · formato ARCKHÉ Learning v7.2 · <a href=\"https://eventos.ARCKHÉ.pro/consultoria-ia/\">eventos.ARCKHÉ.pro/consultoria-ia</a> · <a href=\"https://eventos.ARCKHÉ.pro/prof2030/\">Profesional 2030</a> · <a href=\"https://ARCKHÉ AI/\">ARCKHÉ AI</a>",
   "videos": {
@@ -23,19 +23,19 @@
       "mp4": "https://github.com/linnoff88-dev/consultoria-ia-na-pratica/releases/download/video-v2.0.0/consultoria-ia-na-pratica-completo-16x9.mp4",
       "poster": "assets/img/video/consultoria-na-pratica.jpg",
       "vtt": "assets/vtt/consultoria-na-pratica.vtt",
-      "pagina": "https://linnoff88-dev.github.io/
+      "pagina": "https://linnoff88-dev.github.io/arckhe-formacao-dica-diagnostico-v72/
       "idiomas": {
         "en": {
           "mp4": "https://github.com/linnoff88-dev/consultoria-ia-na-pratica/releases/download/video-v2.0.0/consultoria-ia-na-pratica-completo-16x9-en.mp4",
           "vtt": "assets/vtt/consultoria-na-pratica-en.vtt",
           "duracao": "3 min 18 s",
-          "pagina": "https://linnoff88-dev.github.io/
+          "pagina": "https://linnoff88-dev.github.io/arckhe-formacao-dica-diagnostico-v72/
         },
         "es": {
           "mp4": "https://github.com/linnoff88-dev/consultoria-ia-na-pratica/releases/download/video-v2.0.0/consultoria-ia-na-pratica-completo-16x9-es.mp4",
           "vtt": "assets/vtt/consultoria-na-pratica-es.vtt",
           "duracao": "3 min 38 s",
-          "pagina": "https://linnoff88-dev.github.io/
+          "pagina": "https://linnoff88-dev.github.io/arckhe-formacao-dica-diagnostico-v72/
         }
       }
     }
@@ -93,16 +93,16 @@
         "itens": [
           "El <a href=\"https://eventos.ARCKHÉ.pro/prof2030/\">Profesional 2030</a> tiene cuatro roles: Consultor, Auditor, Mentor y Formador. Los cuatro venden confianza, no construcción.",
           "La Formación DICA es el rol <b>Consultor</b> en el recorte de pequeño negocio: dueño que decide solo, sin TI, con WhatsApp en el centro.",
-          "DICA = Diagnosticar, Implementar, Capacitar, Acompañar. Este curso es la D; el <a href=\"https://linnoff88-dev.github.io/ 2</a> es la I, la C y la A."
+          "DICA = Diagnosticar, Implementar, Capacitar, Acompañar. Este curso es la D; el <a href=\"https://linnoff88-dev.github.io/arckhe-formacao-dica-diagnostico-v72/ 2</a> es la I, la C y la A."
         ]
       },
       {
         "t": "Lo que quedó en Ventas con IA",
         "itens": [
-          "Los 4 roles y \"lo que no eres\": <a href=\"https://linnoff88-dev.github.io/ con IA 1</a> y <a href=\"https://linnoff88-dev.github.io/
-          "Llamada de descubrimiento para vender: <a href=\"https://linnoff88-dev.github.io/ con IA 2</a>.",
-          "Objeciones y cierre: <a href=\"https://linnoff88-dev.github.io/ con IA 3</a>.",
-          "Precio, propuesta y primer cliente: <a href=\"https://linnoff88-dev.github.io/ con IA 4</a>."
+          "Los 4 roles y \"lo que no eres\": <a href=\"https://linnoff88-dev.github.io/arckhe-formacao-dica-diagnostico-v72/ con IA 1</a> y <a href=\"https://linnoff88-dev.github.io/arckhe-formacao-dica-diagnostico-v72/
+          "Llamada de descubrimiento para vender: <a href=\"https://linnoff88-dev.github.io/arckhe-formacao-dica-diagnostico-v72/ con IA 2</a>.",
+          "Objeciones y cierre: <a href=\"https://linnoff88-dev.github.io/arckhe-formacao-dica-diagnostico-v72/ con IA 3</a>.",
+          "Precio, propuesta y primer cliente: <a href=\"https://linnoff88-dev.github.io/arckhe-formacao-dica-diagnostico-v72/ con IA 4</a>."
         ]
       }
     ]

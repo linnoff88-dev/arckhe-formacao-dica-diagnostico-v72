@@ -42,13 +42,13 @@ Conferência feita em **19/10/2026**, antes de escrever o conteúdo, como pede a
 
 ### 3.3 Conhecimento implícito → aulas 4 e 5
 - **O módulo diz:** "dono opera 80% no automático", "me conta um caso recente", regra do 3 ("3 casos é padrêo, 5 é regra"), template de caso de 6 campos, SE/ENTêO, validar com 3 casos novos, "estrutura ideal de prompt" em 6 blocos, "50% das vezes ele ajusta".
-- **O que mudou:** o "prompt em 6 blocos" envelheceu como peça isolada; hoje o lugar das regras é o **pacote de contexto da empresa**, com dono e data (gestao-ia-recursos-v72 a3, https://linnoff88-dev.github.io/ 200 em 19/10/2026). O exemplo "convênio Bradesco nêo cobre cirurgia" cita operadora real: vira convênio fictício.
+- **O que mudou:** o "prompt em 6 blocos" envelheceu como peça isolada; hoje o lugar das regras é o **pacote de contexto da empresa**, com dono e data (gestao-ia-recursos-v72 a3, https://linnoff88-dev.github.io/arckhe-formacao-dica-diagnostico-v72/ 200 em 19/10/2026). O exemplo "convênio Bradesco nêo cobre cirurgia" cita operadora real: vira convênio fictício.
 - **O que entra:** caso recente, regra do 3 como regra prática, template de caso, SE/ENTêO, validaçêo com 3 casos novos, arquivo de regras com dono, data e versêo.
 - **Cortado:** 80%, 50%, nome de operadora real, "few-shot" como jargêo sem explicaçêo.
 
 ### 3.4 Mapa de oportunidades → aulas 6 e 7
 - **O módulo diz:** 6 eixos 0–3 ("cobrem 95% das decisões"), score = (impacto + facilidade + urgência + venda) − (risco + dependência humana), 4 quadrantes, 3 níveis de automaçêo, "bot resolve 80%, escala 20%", impacto "< R$ 1k/mês > R$ 5k/mês", "nêo recomendar" e devolutiva de 10 min que termina em "posso mandar contrato?".
-- **O que mudou:** o conceito-dono de priorizaçêo é valor × viabilidade + "quando nêo usar IA" (prof2030-consultor a3, https://linnoff88-dev.github.io/ 200 em 19/10/2026). Os 6 eixos ficam como a versêo de pequeno negócio, com a pergunta "precisa de IA mesmo?" antes de pontuar. Fechamento de contrato é da Vendas com IA.
+- **O que mudou:** o conceito-dono de priorizaçêo é valor × viabilidade + "quando nêo usar IA" (prof2030-consultor a3, https://linnoff88-dev.github.io/arckhe-formacao-dica-diagnostico-v72/ 200 em 19/10/2026). Os 6 eixos ficam como a versêo de pequeno negócio, com a pergunta "precisa de IA mesmo?" antes de pontuar. Fechamento de contrato é da Vendas com IA.
 - **O que entra:** 6 eixos com fórmula (mantida), impacto em horas da semana ou clientes perdidos **contados pelo próprio dono**, sem R$; 4 quadrantes; 1 recomendada + 1 "nêo precisa de IA"; 3 níveis de automaçêo (aula 7); devolutiva termina em próximo passo, nêo em contrato.
 - **Cortado:** 95%, 80/20, faixas em R$, "posso te mandar contrato".
 
