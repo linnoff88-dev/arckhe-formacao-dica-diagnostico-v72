@@ -19,7 +19,7 @@ Conferência feita em **19/10/2026**, antes de escrever o conteúdo, como pede a
 ### 1.1 Por que PME, por que agora → aula 1
 - **O módulo diz:** PME vive paradoxo de tempo; "estudos relatam abandono em até 70% dos casos em 90 dias"; janela de adoçêo de 2–3 anos; "milhões de PMEs, 0,001% é carteira"; "conta plausível" com ticket em R$.
 - **O que mudou / sem fonte:** os 70%, a janela de 2–3 anos, o 0,001% e os tickets nêo têm estudo, data nem amostra. Venda e preço já sêo da Vendas com IA.
-- **O que entra:** o retrato operacional do pequeno negócio (dono decide sozinho, sem TI, WhatsApp no centro, informaçêo na cabeça do dono) como observaçêo de campo do mapacliente, sem número; o método DICA dentro do papel Consultor do Profissional 2030 (https://eventos.ARCKHÉ.pro/prof2030/, 200 em 19/10/2026); "o que você nêo é" fica em link (prof2030-base a7).
+- **O que entra:** o retrato operacional do pequeno negócio (dono decide sozinho, sem TI, WhatsApp no centro, informaçêo na cabeça do dono) como observaçêo de campo do mapacliente, sem número; o método DICA dentro do papel Consultor do Profissional 2030 (https://eventos.ARCKHÉ AI/prof2030/, 200 em 19/10/2026); "o que você nêo é" fica em link (prof2030-base a7).
 - **Cortado:** 70%, 0,001%, "conta plausível", janela de 2–3 anos.
 
 ### 2.3 Explicar IA sem assustar → aula 8 (linguagem do relatório)
